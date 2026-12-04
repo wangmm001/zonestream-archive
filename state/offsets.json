@@ -1,32 +1,32 @@
 {
   "_meta": {
-    "captured_at": 1796248720,
+    "captured_at": 1796347524,
     "group_id": "gha-archive-1226425261",
     "note": "Read positions reached by this run. Apply with finalize_offsets.py ONLY after data has been durably pushed to git.",
-    "run_id": "46979211549"
+    "run_id": "47242727829"
   },
   "confirmed_newly_registered_domain": {
-    "0": 85486565
+    "0": 86682797
   },
   "newly_issued_certificates_measurements": {
-    "0": 91595452846
+    "0": 91769294377
   },
   "newly_registered_domain": {
-    "0": 182314431
+    "0": 184768897
   },
   "newly_registered_domains_measurements": {
-    "0": 113393926468,
-    "1": 11921517049,
-    "2": 11925073141,
-    "3": 11924932915
+    "0": 113506881428,
+    "1": 12034432942,
+    "2": 12034671567,
+    "3": 12034554338
   },
   "newly_registered_fqdn": {
-    "0": 188594858
+    "0": 190058910
   },
   "newly_registered_fqdn_measurements": {
-    "0": 88081249616,
-    "1": 5478256535,
-    "2": 5478116562,
-    "3": 5477881254
+    "0": 88130867342,
+    "1": 5527864561,
+    "2": 5527729052,
+    "3": 5527497566
   }
 }
